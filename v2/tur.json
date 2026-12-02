@@ -1115,7 +1115,8 @@
     0.142
    ],
    "pano": {
-    "k2": "pano/ust_avlu-1-2k.jpg?v=694ec35d"
+    "k2": "pano/ust_avlu-1-2k.jpg?v=3486bd58",
+    "k4": "pano/ust_avlu-1-4k.jpg?v=546be76e"
    },
    "yon": 155.0
   },
@@ -1153,7 +1154,8 @@
     }
    },
    "pano": {
-    "k2": "pano/ust_antre-1-2k.jpg?v=3ba8b2ed"
+    "k2": "pano/ust_antre-1-2k.jpg?v=5bba09dc",
+    "k4": "pano/ust_antre-1-4k.jpg?v=30759acf"
    }
   },
   {
@@ -1181,7 +1183,8 @@
    },
    "kisa": "Antre",
    "pano": {
-    "k2": "pano/ust_antre-2-2k.jpg?v=2cffc4a7"
+    "k2": "pano/ust_antre-2-2k.jpg?v=340df26b",
+    "k4": "pano/ust_antre-2-4k.jpg?v=9d9dfe18"
    }
   },
   {
@@ -1203,7 +1206,8 @@
    },
    "kisa": "Vestiyer",
    "pano": {
-    "k2": "pano/ust_vestiyer-1-2k.jpg?v=43e21a49"
+    "k2": "pano/ust_vestiyer-1-2k.jpg?v=2acedef8",
+    "k4": "pano/ust_vestiyer-1-4k.jpg?v=d0c0138f"
    }
   },
   {
@@ -1228,7 +1232,8 @@
    },
    "kisa": "Yatak odası 1",
    "pano": {
-    "k2": "pano/ust_yatak-kd-1-2k.jpg?v=69a73d40"
+    "k2": "pano/ust_yatak-kd-1-2k.jpg?v=769da1ba",
+    "k4": "pano/ust_yatak-kd-1-4k.jpg?v=a1ef03df"
    }
   },
   {
@@ -1249,7 +1254,8 @@
     "y": 0.0986
    },
    "pano": {
-    "k2": "pano/ust_yatak-kd-2-2k.jpg?v=af0215ef"
+    "k2": "pano/ust_yatak-kd-2-2k.jpg?v=9d89d152",
+    "k4": "pano/ust_yatak-kd-2-4k.jpg?v=c17564a9"
    }
   },
   {
@@ -1272,7 +1278,8 @@
    },
    "kisa": "Banyo 1",
    "pano": {
-    "k2": "pano/ust_banyo-kd-1-2k.jpg?v=fa383eb7"
+    "k2": "pano/ust_banyo-kd-1-2k.jpg?v=c0d8fcf3",
+    "k4": "pano/ust_banyo-kd-1-4k.jpg?v=a8d2ecf4"
    }
   },
   {
@@ -1296,7 +1303,8 @@
    },
    "kisa": "Yatak odası 2",
    "pano": {
-    "k2": "pano/ust_yatak-gb-1-2k.jpg?v=d5828705"
+    "k2": "pano/ust_yatak-gb-1-2k.jpg?v=a5ac23dd",
+    "k4": "pano/ust_yatak-gb-1-4k.jpg?v=26baf13e"
    }
   },
   {
@@ -1318,7 +1326,8 @@
     "y": 0.9196
    },
    "pano": {
-    "k2": "pano/ust_yatak-gb-2-2k.jpg?v=f0bf0f6a"
+    "k2": "pano/ust_yatak-gb-2-2k.jpg?v=fc5110a3",
+    "k4": "pano/ust_yatak-gb-2-4k.jpg?v=66ef5dd7"
    }
   },
   {
@@ -1341,7 +1350,8 @@
    },
    "kisa": "Banyo 2",
    "pano": {
-    "k2": "pano/ust_banyo-gb-1-2k.jpg?v=9fc6a2f1"
+    "k2": "pano/ust_banyo-gb-1-2k.jpg?v=65da2e6e",
+    "k4": "pano/ust_banyo-gb-1-4k.jpg?v=61771d9f"
    }
   },
   {
@@ -1365,7 +1375,8 @@
    },
    "kisa": "Ebeveyn odası",
    "pano": {
-    "k2": "pano/ust_yatak-gd-1-2k.jpg?v=fb217958"
+    "k2": "pano/ust_yatak-gd-1-2k.jpg?v=4e69bbef",
+    "k4": "pano/ust_yatak-gd-1-4k.jpg?v=277339eb"
    }
   },
   {
@@ -1387,7 +1398,8 @@
     "y": 0.901
    },
    "pano": {
-    "k2": "pano/ust_yatak-gd-2-2k.jpg?v=a951cdd9"
+    "k2": "pano/ust_yatak-gd-2-2k.jpg?v=a879946c",
+    "k4": "pano/ust_yatak-gd-2-4k.jpg?v=b7bd3efb"
    }
   },
   {
@@ -1412,7 +1424,8 @@
     "y": 0.6227
    },
    "pano": {
-    "k2": "pano/ust_yatak-gd-3-2k.jpg?v=39965efe"
+    "k2": "pano/ust_yatak-gd-3-2k.jpg?v=6d655317",
+    "k4": "pano/ust_yatak-gd-3-4k.jpg?v=c385b6a4"
    }
   },
   {
@@ -1435,7 +1448,8 @@
     "y": 0.6552
    },
    "pano": {
-    "k2": "pano/ust_yatak-gd-4-2k.jpg?v=ffe1941f"
+    "k2": "pano/ust_yatak-gd-4-2k.jpg?v=b54c39f8",
+    "k4": "pano/ust_yatak-gd-4-4k.jpg?v=4e65c5b3"
    }
   },
   {
@@ -1457,7 +1471,8 @@
    },
    "kisa": "Ebeveyn banyosu",
    "pano": {
-    "k2": "pano/ust_banyo-gd-1-2k.jpg?v=ff0bb0da"
+    "k2": "pano/ust_banyo-gd-1-2k.jpg?v=88aa4fdf",
+    "k4": "pano/ust_banyo-gd-1-4k.jpg?v=be5a39ee"
    }
   },
   {
@@ -1491,7 +1506,8 @@
     0.2296
    ],
    "pano": {
-    "k2": "pano/ust_dis-1-2k.jpg?v=8293d4db"
+    "k2": "pano/ust_dis-1-2k.jpg?v=2e0c3a70",
+    "k4": "pano/ust_dis-1-4k.jpg?v=5f015c48"
    }
   },
   {
@@ -1531,7 +1547,8 @@
     }
    },
    "pano": {
-    "k2": "pano/ust_dis-2-2k.jpg?v=ff152bf8"
+    "k2": "pano/ust_dis-2-2k.jpg?v=6d4e97ae",
+    "k4": "pano/ust_dis-2-4k.jpg?v=3b434b08"
    }
   },
   {
@@ -1556,7 +1573,8 @@
    },
    "kisa": "Salon",
    "pano": {
-    "k2": "pano/salon-1-2k.jpg?v=0374de42"
+    "k2": "pano/salon-1-2k.jpg?v=22e7ae1e",
+    "k4": "pano/salon-1-4k.jpg?v=61a1d464"
    }
   },
   {
@@ -1581,7 +1599,8 @@
    },
    "kisa": "Salon – bahçe",
    "pano": {
-    "k2": "pano/salon-2-2k.jpg?v=0a662ae5"
+    "k2": "pano/salon-2-2k.jpg?v=fbcf60ae",
+    "k4": "pano/salon-2-4k.jpg?v=94a1609e"
    }
   },
   {
@@ -1605,7 +1624,8 @@
     "y": 0.8001
    },
    "pano": {
-    "k2": "pano/salon-3-2k.jpg?v=6d01a8e7"
+    "k2": "pano/salon-3-2k.jpg?v=0fb3f65a",
+    "k4": "pano/salon-3-4k.jpg?v=b8ce44ec"
    }
   },
   {
@@ -1629,7 +1649,8 @@
    },
    "kisa": "Yemek",
    "pano": {
-    "k2": "pano/yemek-1-2k.jpg?v=adcf3f31"
+    "k2": "pano/yemek-1-2k.jpg?v=6916a83c",
+    "k4": "pano/yemek-1-4k.jpg?v=cc6d31a4"
    }
   },
   {
@@ -1652,7 +1673,8 @@
    },
    "kisa": "Mutfak",
    "pano": {
-    "k2": "pano/mutfak-1-2k.jpg?v=a082374e"
+    "k2": "pano/mutfak-1-2k.jpg?v=bba411c3",
+    "k4": "pano/mutfak-1-4k.jpg?v=6124fd30"
    }
   },
   {
@@ -1674,7 +1696,8 @@
     "y": 0.6135
    },
    "pano": {
-    "k2": "pano/mutfak-2-2k.jpg?v=04a6635f"
+    "k2": "pano/mutfak-2-2k.jpg?v=a42b6cfa",
+    "k4": "pano/mutfak-2-4k.jpg?v=f67b3c44"
    }
   },
   {
@@ -1699,7 +1722,8 @@
    },
    "kisa": "Antre",
    "pano": {
-    "k2": "pano/antre-1-2k.jpg?v=59ead35f"
+    "k2": "pano/antre-1-2k.jpg?v=e9868e72",
+    "k4": "pano/antre-1-4k.jpg?v=7ebbef83"
    }
   },
   {
@@ -1736,7 +1760,8 @@
     }
    },
    "pano": {
-    "k2": "pano/antre-2-2k.jpg?v=ca987b63"
+    "k2": "pano/antre-2-2k.jpg?v=25c28585",
+    "k4": "pano/antre-2-4k.jpg?v=152aad0f"
    },
    "yon": -70.0
   },
@@ -1770,7 +1795,8 @@
     }
    },
    "pano": {
-    "k2": "pano/merdiven-1-2k.jpg?v=13ce3595"
+    "k2": "pano/merdiven-1-2k.jpg?v=a235094a",
+    "k4": "pano/merdiven-1-4k.jpg?v=15203dec"
    }
   },
   {
@@ -1792,7 +1818,8 @@
    },
    "kisa": "WC",
    "pano": {
-    "k2": "pano/wc-1-2k.jpg?v=9585a23c"
+    "k2": "pano/wc-1-2k.jpg?v=321992df",
+    "k4": "pano/wc-1-4k.jpg?v=1157e65e"
    }
   },
   {
@@ -1815,7 +1842,8 @@
    },
    "kisa": "Sandık odası",
    "pano": {
-    "k2": "pano/sandik-1-2k.jpg?v=fec83bf4"
+    "k2": "pano/sandik-1-2k.jpg?v=308840fa",
+    "k4": "pano/sandik-1-4k.jpg?v=dc568104"
    }
   },
   {
@@ -1837,7 +1865,8 @@
     "y": 0.2053
    },
    "pano": {
-    "k2": "pano/sandik-2-2k.jpg?v=d93eb68e"
+    "k2": "pano/sandik-2-2k.jpg?v=248abccc",
+    "k4": "pano/sandik-2-4k.jpg?v=27371787"
    }
   },
   {
@@ -1872,7 +1901,8 @@
     0.716
    ],
    "pano": {
-    "k2": "pano/teras-1-2k.jpg?v=25ea9589"
+    "k2": "pano/teras-1-2k.jpg?v=6139ad2b",
+    "k4": "pano/teras-1-4k.jpg?v=7040048d"
    }
   },
   {
@@ -1909,7 +1939,8 @@
     0.736
    ],
    "pano": {
-    "k2": "pano/havuz-1-2k.jpg?v=50c591dd"
+    "k2": "pano/havuz-1-2k.jpg?v=01f7c4a2",
+    "k4": "pano/havuz-1-4k.jpg?v=2007f38c"
    }
   },
   {
@@ -1941,7 +1972,8 @@
     0.832
    ],
    "pano": {
-    "k2": "pano/ates-1-2k.jpg?v=024da465"
+    "k2": "pano/ates-1-2k.jpg?v=2c8e90a9",
+    "k4": "pano/ates-1-4k.jpg?v=2f24446a"
    }
   },
   {
@@ -1977,7 +2009,8 @@
     0.4931
    ],
    "pano": {
-    "k2": "pano/bahce-1-2k.jpg?v=88114bef"
+    "k2": "pano/bahce-1-2k.jpg?v=939c0782",
+    "k4": "pano/bahce-1-4k.jpg?v=79832b00"
    }
   },
   {
@@ -2012,7 +2045,8 @@
     0.3646
    ],
    "pano": {
-    "k2": "pano/dis-1-2k.jpg?v=f9482497"
+    "k2": "pano/dis-1-2k.jpg?v=53b1f0b5",
+    "k4": "pano/dis-1-4k.jpg?v=f615c786"
    }
   },
   {
@@ -2036,7 +2070,8 @@
     "y": 0.4807
    },
    "pano": {
-    "k2": "pano/merdiven-2-2k.jpg?v=c64c58d2"
+    "k2": "pano/merdiven-2-2k.jpg?v=916455f4",
+    "k4": "pano/merdiven-2-4k.jpg?v=187c52f7"
    }
   },
   {
@@ -2081,7 +2116,8 @@
     }
    },
    "pano": {
-    "k2": "pano/bahce-merdiven-1-2k.jpg?v=964265ec"
+    "k2": "pano/bahce-merdiven-1-2k.jpg?v=9eb192f1",
+    "k4": "pano/bahce-merdiven-1-4k.jpg?v=ae04fe81"
    }
   },
   {
@@ -2115,7 +2151,8 @@
     0.51
    ],
    "pano": {
-    "k2": "pano/dis-2-2k.jpg?v=7f839b9a"
+    "k2": "pano/dis-2-2k.jpg?v=b886a99e",
+    "k4": "pano/dis-2-4k.jpg?v=b7770b0a"
    }
   },
   {
@@ -2144,7 +2181,8 @@
    },
    "kisa": "Merdiven",
    "pano": {
-    "k2": "pano/bodrum_antre-1-2k.jpg?v=75424ef6"
+    "k2": "pano/bodrum_antre-1-2k.jpg?v=d8966793",
+    "k4": "pano/bodrum_antre-1-4k.jpg?v=b0fa2ae3"
    }
   },
   {
@@ -2176,7 +2214,8 @@
    },
    "kisa": "Antre",
    "pano": {
-    "k2": "pano/bodrum_antre-2-2k.jpg?v=9df4dfe4"
+    "k2": "pano/bodrum_antre-2-2k.jpg?v=442793ac",
+    "k4": "pano/bodrum_antre-2-4k.jpg?v=dfb90093"
    }
   },
   {
@@ -2208,7 +2247,8 @@
     }
    },
    "pano": {
-    "k2": "pano/bodrum_merdiven-1-2k.jpg?v=98e55b21"
+    "k2": "pano/bodrum_merdiven-1-2k.jpg?v=de3c0054",
+    "k4": "pano/bodrum_merdiven-1-4k.jpg?v=8e399a02"
    }
   },
   {
@@ -2231,7 +2271,8 @@
    },
    "kisa": "Teknik oda",
    "pano": {
-    "k2": "pano/bodrum_teknik-1-2k.jpg?v=d51b57fe"
+    "k2": "pano/bodrum_teknik-1-2k.jpg?v=bc2e256e",
+    "k4": "pano/bodrum_teknik-1-4k.jpg?v=90c4697a"
    }
   },
   {
@@ -2254,7 +2295,8 @@
    },
    "kisa": "Çamaşır",
    "pano": {
-    "k2": "pano/bodrum_camasir-1-2k.jpg?v=a24d08f1"
+    "k2": "pano/bodrum_camasir-1-2k.jpg?v=46937d10",
+    "k4": "pano/bodrum_camasir-1-4k.jpg?v=a88fcea5"
    }
   },
   {
@@ -2278,7 +2320,8 @@
    },
    "kisa": "Oda",
    "pano": {
-    "k2": "pano/bodrum_oda-1-2k.jpg?v=d03d2475"
+    "k2": "pano/bodrum_oda-1-2k.jpg?v=9e6fc041",
+    "k4": "pano/bodrum_oda-1-4k.jpg?v=7a8ec5a8"
    }
   },
   {
@@ -2301,7 +2344,8 @@
     "y": 0.1685
    },
    "pano": {
-    "k2": "pano/bodrum_oda-2-2k.jpg?v=67b1f835"
+    "k2": "pano/bodrum_oda-2-2k.jpg?v=b8e027c7",
+    "k4": "pano/bodrum_oda-2-4k.jpg?v=ee37eb4b"
    }
   },
   {
@@ -2326,7 +2370,8 @@
    },
    "kisa": "Hamam",
    "pano": {
-    "k2": "pano/bodrum_hamam-1-2k.jpg?v=4bd53087"
+    "k2": "pano/bodrum_hamam-1-2k.jpg?v=7dfc3bb7",
+    "k4": "pano/bodrum_hamam-1-4k.jpg?v=77c0f647"
    }
   },
   {
@@ -2349,7 +2394,8 @@
     "y": 0.5578
    },
    "pano": {
-    "k2": "pano/bodrum_hamam-2-2k.jpg?v=c20f8e11"
+    "k2": "pano/bodrum_hamam-2-2k.jpg?v=38055997",
+    "k4": "pano/bodrum_hamam-2-4k.jpg?v=04f81671"
    }
   },
   {
@@ -2371,7 +2417,8 @@
    },
    "kisa": "WC 1",
    "pano": {
-    "k2": "pano/bodrum_wc-1-2k.jpg?v=cd1bd0c2"
+    "k2": "pano/bodrum_wc-1-2k.jpg?v=bacfc71a",
+    "k4": "pano/bodrum_wc-1-4k.jpg?v=7c326d84"
    }
   },
   {
@@ -2394,7 +2441,8 @@
    },
    "kisa": "WC 2",
    "pano": {
-    "k2": "pano/bodrum_wc-2-2k.jpg?v=d9ee8483"
+    "k2": "pano/bodrum_wc-2-2k.jpg?v=3c38ccd3",
+    "k4": "pano/bodrum_wc-2-4k.jpg?v=a3a759f3"
    }
   },
   {
@@ -2418,7 +2466,8 @@
    },
    "kisa": "Sinema",
    "pano": {
-    "k2": "pano/bodrum_sinema-1-2k.jpg?v=4b48bfec"
+    "k2": "pano/bodrum_sinema-1-2k.jpg?v=6a8407d6",
+    "k4": "pano/bodrum_sinema-1-4k.jpg?v=6cd48e75"
    }
   },
   {
@@ -2440,7 +2489,8 @@
     "y": 0.9135
    },
    "pano": {
-    "k2": "pano/bodrum_sinema-2-2k.jpg?v=88f534a6"
+    "k2": "pano/bodrum_sinema-2-2k.jpg?v=1d22f4d3",
+    "k4": "pano/bodrum_sinema-2-4k.jpg?v=cae93b5d"
    }
   },
   {
@@ -2464,7 +2514,8 @@
    },
    "kisa": "Spor",
    "pano": {
-    "k2": "pano/bodrum_spor-1-2k.jpg?v=56fe55be"
+    "k2": "pano/bodrum_spor-1-2k.jpg?v=d57d9af6",
+    "k4": "pano/bodrum_spor-1-4k.jpg?v=e15d0f84"
    }
   },
   {
@@ -2486,7 +2537,8 @@
     "y": 0.8244
    },
    "pano": {
-    "k2": "pano/bodrum_spor-2-2k.jpg?v=b1079161"
+    "k2": "pano/bodrum_spor-2-2k.jpg?v=592d1cb6",
+    "k4": "pano/bodrum_spor-2-4k.jpg?v=a6f8cd3a"
    }
   }
  ]
